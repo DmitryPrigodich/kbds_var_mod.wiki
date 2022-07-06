@@ -34,7 +34,7 @@ prefetch{}
 ```
 
 ## Main{}
-| name             | type      | values            | example                   | location              | description  |
+| name             | type      | values            | example                   | class                 | description  |
 | ---------------- | --------- | ----------------- | ------------------------- | --------------------- | ------------ |
 | class            | string    | see below         | chesspiece                | common                | game object type |
 | model            | string    | *.bma             | chosha.bma                | common                | model to use |
@@ -116,8 +116,8 @@ infobox {
 | boat          | 16    | map boats info |
 | box           | 162   | small objects info |
 | static        | 1925  | static objects info |
-| dynamic       | 383   | battlefield unit info |
-| multistate    | 0       | battlefield unit info |
+| dynamic       | 383   | dynamic objects info |
+| multistate    | 83    | battlefield unit info |
 
 #### Class Examples
 
